@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Ever Wonder how Marshmallows Expand in the Microwave?</h1>
+    <p>This is how it happens and why it occurs.</p>
+  </header>
+
+  <main>
+    <button id="greet-btn">click to learn more</button>
+    <p id="message"></p>
+    <p id="marshmallow-info"></p>
+    <p id="Microwave"></p>
+    <p id="timeline-message"></p>
+
+    <section id="growth-simulator">
+      <div class="simulator-row">
+        <div class="slider-controls">
+          <label for="time-slider">Microwave Time: <span id="time-value">0</span>s</label>
+          <input type="range" id="time-slider" min="0" max="60" value="0" step="1" />
+        </div>
+
+        <div id="marshmallow-visual" aria-hidden="true"></div>
+      </div>
+
+      <p id="growth-status">0s: Normal size—air bubbles and water are at room temperature.</p>
+    </section>
+
+    <p id="extra-info"></p>
+    <p id="extra-info2"></p>
+
+    <section id="quiz-section">
+      <h2>Info Quiz!</h2>
+
+      <div
+        class="quiz-step"
+        data-step="0"
+        data-explanation="Great work. As steam is built within the marshamllow from the water heating into a gas, it pushes against the air and outer structure to expand. This is from the water molecules as a gas having large amounts of energy to move and bounce off the walls of the marshmallow to create pressure, untill it begins expanding."
+      >
+        <p id="quiz-question">What happens to the water inside the marshmallow as it heats up?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-choice" data-correct="false">It slows down its movements and the marshmallow stays the same</button>
+          <button type="button" class="quiz-choice" data-correct="true">It turns into steam and pushes on the air pockets in the marshamllow, along with the outer structure</button>
+          <button type="button" class="quiz-choice" data-correct="false">The marshmallow immediatly begin to melt from the water</button>
+        </div>
+        <p class="quiz-feedback"></p>
+        <button type="button" class="next-btn" style="display: none;">Next</button>
+      </div>
+
+      <div
+        class="quiz-step"
+        data-step="1"
+        style="display: none;"
+        data-explanation="Nice job! At this point of around 45 seconds, the marshmallow is able to quicly burst as the structure has melted and is no longer stable, so air and steam built up in the marshmallow that allowed for it to grow rushes out and causes it to shrink. The sugar within begins to caramelize as it burns without the water being there to stop it. Water has a boiling point of 212°F (100°C) so without the water there to stop it from reaching higher temperatures to where sugar melts (bit past 300°F) so without the water it can reach high enough temps to melt and carmelize. Since after 45 seconds the water begins to leave as the marshamllow bursts, the sugar is left to begin burning."
+      >
+        <p id="quiz-question-2">What usually happens to the marshmallow after around 45 seconds in the microwave? (try not to look above) </p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-choice" data-correct="false">It keeps puffing up forever</button>
+          <button type="button" class="quiz-choice" data-correct="true">Bubbles pop and it starts shrinking/caramelizing as sugar burns</button>
+          <button type="button" class="quiz-choice" data-correct="false">It turns back into cold water</button>
+        </div>
+        <p class="quiz-feedback"></p>
+        <button type="button" class="next-btn" style="display: none;">Finish Quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
