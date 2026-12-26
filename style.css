@@ -1,0 +1,75 @@
+body {
+  background: linear-gradient(180deg, #f6ebce 0%, #f3fbfd 100%);
+  min-height: 100vh;
+  color: #1f1f1f;
+  font-family: system-ui, sans-serif;
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+#growth-simulator {
+  margin-top: 1.5rem;
+  display: none;
+}
+
+.simulator-row {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  min-height: 120px;
+  margin-bottom: 0.75rem;
+}
+
+.slider-controls {
+  flex: 1;
+  max-width: 320px;
+}
+
+#time-slider {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 0.5rem 0 1rem;
+}
+
+#marshmallow-visual {
+  width: 60px;
+  height: 44px;
+  background-color: #fff8f5;
+  border: 2px solid #d6c7c2;
+  border-radius: 12px;
+  transform-origin: center;
+  transition: transform 0.1s ease, border-radius 0.1s ease;
+}
+
+#quiz-section {
+  display: none;
+  margin-top: 2rem;
+}
+
+.quiz-step {
+  margin-bottom: 1.5rem;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 420px;
+  margin-bottom: 0.75rem;
+}
+
+.quiz-feedback {
+  margin-top: 0.5rem;
+}
+
+.next-btn {
+  margin-top: 0.5rem;
+}
